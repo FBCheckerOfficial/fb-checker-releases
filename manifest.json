@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "download_url": "https://github.com/FBCheckerOfficial/fb-checker-releases/releases/download/v1.3.2/tool.exe",
-  "sha256": "d9aa3a69d3e96e5dd5770888bd4a4e9fcefc3f84ca82cd780e7922791437a0b1",
-  "signature": "7f80934b47da6d6483db3c0320ad0aa09440c9948f153bd4bf8003ac52d8ce090bb83e0f5864095807ba453cab571f1e5b22d5eb36234d82ce23dfdd210d8c01"
+  "version": "1.3.3",
+  "download_url": "https://github.com/FBCheckerOfficial/fb-checker-releases/releases/download/v1.3.3/tool.exe",
+  "sha256": "38755ef0232d4452654a1dc5eca3841d9593f550a9bd3eac3ca09761ce56975b",
+  "signature": "cac747327b0fa2eabe210511a4c485e8e90b2e980fd148a9f23cfa84ce3e2867dbc6ee12d421fa8380fa14d5e20e4fa35856dcecc8df9fa5678b2eaaeeb69e07"
 }
